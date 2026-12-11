@@ -1,7 +1,8 @@
 class Solution {
 public:
     int pivotIndex(vector<int>& nums) {
-        
+
+        // code here
         int n=nums.size();
         int sum=0,left=0,right=0;
 
